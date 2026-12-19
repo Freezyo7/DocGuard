@@ -1,0 +1,34 @@
+{
+  "classes": [
+    "blur",
+    "cropped",
+    "glare",
+    "rotated",
+    "valid"
+  ],
+  "class_to_idx": {
+    "blur": 0,
+    "cropped": 1,
+    "glare": 2,
+    "rotated": 3,
+    "valid": 4
+  },
+  "idx_to_class": {
+    "0": "blur",
+    "1": "cropped",
+    "2": "glare",
+    "3": "rotated",
+    "4": "valid"
+  },
+  "image_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ]
+}

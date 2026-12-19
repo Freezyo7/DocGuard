@@ -1,0 +1,54 @@
+{
+  "project": "docguard-kyc",
+  "created_at": "2026-12-19T16:54:21.953180+00:00",
+  "seed": 42,
+  "pii_free": true,
+  "split_strategy": "split base mock ID cards 70/15/15 before class transforms (zero data leakage)",
+  "image_size": {
+    "width": 640,
+    "height": 480
+  },
+  "classes": [
+    "valid",
+    "blur",
+    "glare",
+    "cropped",
+    "rotated"
+  ],
+  "num_base_images": 500,
+  "base_images_per_split": {
+    "train": 350,
+    "val": 75,
+    "test": 75
+  },
+  "class_counts_per_split": {
+    "train": {
+      "valid": 350,
+      "blur": 350,
+      "glare": 350,
+      "cropped": 350,
+      "rotated": 350
+    },
+    "val": {
+      "valid": 75,
+      "blur": 75,
+      "glare": 75,
+      "cropped": 75,
+      "rotated": 75
+    },
+    "test": {
+      "valid": 75,
+      "blur": 75,
+      "glare": 75,
+      "cropped": 75,
+      "rotated": 75
+    }
+  },
+  "total_images_per_split": {
+    "train": 1750,
+    "val": 375,
+    "test": 375
+  },
+  "total_images": 2500,
+  "sample_grid_path": "artifacts/sample_grid.png"
+}

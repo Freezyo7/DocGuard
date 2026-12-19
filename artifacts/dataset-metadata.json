@@ -1,0 +1,19 @@
+{
+  "title": "DocGuard Synthetic KYC Document Quality Dataset",
+  "id": "YOUR_KAGGLE_USERNAME/docguard-synthetic-kyc-document-quality",
+  "subtitle": "Zero-PII synthetic ID cards labeled for valid, blur, glare, cropped, and rotated capture quality.",
+  "description": "DocGuard Synthetic KYC Document Quality Dataset contains 2,500 zero-PII 640x480 JPEG images generated from 500 procedurally rendered mock ID card templates using Pillow and OpenCV. Base templates include randomized pastel tints, security wave/hatch patterns, header bars, abstract silhouette placeholder portraits, dummy text (e.g., DEMO USER, MOCK-0000, XX/XX/XXXX), and mock barcode or MRZ strips. To guarantee zero data leakage, the 500 base cards are split 70% train (350) / 15% val (75) / 15% test (75) before applying five balanced class transforms per split: valid (mild brightness/contrast/JPEG jitter), blur (Gaussian or directional motion blur), glare (bright white/warm-yellow specular ellipses), cropped (18%-35% side or corner cut off), and rotated (+/-15-45, 90, or 180 degrees with dark/neutral padding). Includes dataset_summary.json with exact class counts per split.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "keywords": [
+    "computer vision",
+    "image classification",
+    "synthetic data",
+    "kyc",
+    "document quality"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "project": "docguard-kyc",
+  "created_at": "2026-12-19T17:15:09.589887+00:00",
+  "model_name": "mobilenetv3_small_100",
+  "pretrained": true,
+  "device_trained": "cpu",
+  "mixed_precision": false,
+  "seed": 42,
+  "hyperparameters": {
+    "image_size": 224,
+    "batch_size": 32,
+    "epochs": 12,
+    "optimizer": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "scheduler": "CosineAnnealingLR",
+    "loss": "CrossEntropyLoss"
+  },
+  "best_checkpoint": {
+    "path": "artifacts/docguard_mobilenetv3.pt",
+    "best_epoch": 8,
+    "best_val_macro_f1": 0.9947,
+    "best_val_loss": 0.0179,
+    "training_time_sec": 705.75
+  },
+  "test_metrics": {
+    "num_samples": 375,
+    "loss": 0.0089,
+    "accuracy": 0.9973,
+    "macro_f1": 0.9973,
+    "per_class": {
+      "blur": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 75
+      },
+      "cropped": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 75
+      },
+      "glare": {
+        "precision": 1.0,
+        "recall": 0.9867,
+        "f1": 0.9933,
+        "support": 75
+      },
+      "rotated": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 75
+      },
+      "valid": {
+        "precision": 0.9868,
+        "recall": 1.0,
+        "f1": 0.9934,
+        "support": 75
+      }
+    },
+    "confusion_matrix_order": [
+      "valid",
+      "blur",
+      "glare",
+      "cropped",
+      "rotated"
+    ],
+    "confusion_matrix": [
+      [
+        75,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        75,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        74,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        75,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        75
+      ]
+    ]
+  },
+  "cpu_inference_latency": {
+    "mean_ms": 11.077,
+    "std_ms": 2.747,
+    "p50_ms": 10.759,
+    "p95_ms": 13.235,
+    "runs": 100,
+    "warmup": 10
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.00029489,
+      "train_loss": 0.62303,
+      "train_acc": 0.87886,
+      "val_loss": 0.44577,
+      "val_acc": 0.936,
+      "val_macro_f1": 0.93695,
+      "epoch_sec": 67.49
+    },
+    {
+      "epoch": 2,
+      "lr": 0.0002799,
+      "train_loss": 0.08963,
+      "train_acc": 0.98057,
+      "val_loss": 0.06819,
+      "val_acc": 0.984,
+      "val_macro_f1": 0.98413,
+      "epoch_sec": 56.75
+    },
+    {
+      "epoch": 3,
+      "lr": 0.00025607,
+      "train_loss": 0.01406,
+      "train_acc": 0.99486,
+      "val_loss": 0.38432,
+      "val_acc": 0.936,
+      "val_macro_f1": 0.93399,
+      "epoch_sec": 62.69
+    },
+    {
+      "epoch": 4,
+      "lr": 0.000225,
+      "train_loss": 0.03014,
+      "train_acc": 0.99086,
+      "val_loss": 0.0383,
+      "val_acc": 0.992,
+      "val_macro_f1": 0.992,
+      "epoch_sec": 56.01
+    },
+    {
+      "epoch": 5,
+      "lr": 0.00018882,
+      "train_loss": 0.05629,
+      "train_acc": 0.98971,
+      "val_loss": 0.0917,
+      "val_acc": 0.97067,
+      "val_macro_f1": 0.9706,
+      "epoch_sec": 57.16
+    },
+    {
+      "epoch": 6,
+      "lr": 0.00015,
+      "train_loss": 0.00709,
+      "train_acc": 0.99771,
+      "val_loss": 0.01097,
+      "val_acc": 0.992,
+      "val_macro_f1": 0.992,
+      "epoch_sec": 57.42
+    },
+    {
+      "epoch": 7,
+      "lr": 0.00011118,
+      "train_loss": 0.01649,
+      "train_acc": 0.99714,
+      "val_loss": 0.05499,
+      "val_acc": 0.984,
+      "val_macro_f1": 0.98399,
+      "epoch_sec": 55.94
+    },
+    {
+      "epoch": 8,
+      "lr": 7.5e-05,
+      "train_loss": 0.00184,
+      "train_acc": 0.99943,
+      "val_loss": 0.01786,
+      "val_acc": 0.99467,
+      "val_macro_f1": 0.99467,
+      "epoch_sec": 56.9
+    },
+    {
+      "epoch": 9,
+      "lr": 4.393e-05,
+      "train_loss": 0.00206,
+      "train_acc": 0.99886,
+      "val_loss": 0.03161,
+      "val_acc": 0.99467,
+      "val_macro_f1": 0.99467,
+      "epoch_sec": 56.54
+    },
+    {
+      "epoch": 10,
+      "lr": 2.01e-05,
+      "train_loss": 0.00014,
+      "train_acc": 1.0,
+      "val_loss": 0.0307,
+      "val_acc": 0.99467,
+      "val_macro_f1": 0.99467,
+      "epoch_sec": 57.72
+    },
+    {
+      "epoch": 11,
+      "lr": 5.11e-06,
+      "train_loss": 0.00066,
+      "train_acc": 0.99943,
+      "val_loss": 0.02717,
+      "val_acc": 0.99467,
+      "val_macro_f1": 0.99467,
+      "epoch_sec": 59.35
+    },
+    {
+      "epoch": 12,
+      "lr": 0.0,
+      "train_loss": 5e-05,
+      "train_acc": 1.0,
+      "val_loss": 0.02656,
+      "val_acc": 0.99467,
+      "val_macro_f1": 0.99467,
+      "epoch_sec": 61.64
+    }
+  ],
+  "artifacts": {
+    "checkpoint": "artifacts/docguard_mobilenetv3.pt",
+    "labels": "artifacts/labels.json",
+    "confusion_matrix": "artifacts/confusion_matrix.png"
+  }
+}
